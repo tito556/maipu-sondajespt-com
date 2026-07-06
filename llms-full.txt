@@ -1,0 +1,51 @@
+# Geotecnia1 — Maipú
+
+> Geotechnical engineering services in Maipú, Chile.
+
+## Services
+- [Aislacion Sismica](https://maipu.sondajespt.com/aislacion-sismica/)
+- [Anclajes](https://maipu.sondajespt.com/anclajes/)
+- [Calicatas](https://maipu.sondajespt.com/calicatas/)
+- [Cbr Vial](https://maipu.sondajespt.com/cbr-vial/)
+- [Cimentaciones](https://maipu.sondajespt.com/cimentaciones/)
+- [Columnas Grava](https://maipu.sondajespt.com/columnas-grava/)
+- [Densidad Cono Arena](https://maipu.sondajespt.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://maipu.sondajespt.com/ensayo-cpt/)
+- [Ensayos Proctor](https://maipu.sondajespt.com/ensayos-proctor/)
+- [Estabilidad Taludes](https://maipu.sondajespt.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://maipu.sondajespt.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://maipu.sondajespt.com/excavaciones-subterraneo/)
+- [Exploracion](https://maipu.sondajespt.com/exploracion/)
+- [Geotecnia Vial](https://maipu.sondajespt.com/geotecnia-vial/)
+- [Granulometria](https://maipu.sondajespt.com/granulometria/)
+- [Inyecciones](https://maipu.sondajespt.com/inyecciones/)
+- [Laboratorio In Situ](https://maipu.sondajespt.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://maipu.sondajespt.com/laboratorio-lab/)
+- [Licuefaccion](https://maipu.sondajespt.com/licuefaccion/)
+- [Limites Atterberg](https://maipu.sondajespt.com/limites-atterberg/)
+- [Losas Fundacion](https://maipu.sondajespt.com/losas-fundacion/)
+- [Masw](https://maipu.sondajespt.com/masw/)
+- [Mejoramiento](https://maipu.sondajespt.com/mejoramiento/)
+- [Microzonificacion Sismica](https://maipu.sondajespt.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://maipu.sondajespt.com/monitoreo-excavaciones/)
+- [Muros Contencion](https://maipu.sondajespt.com/muros-contencion/)
+- [Pavimento Flexible](https://maipu.sondajespt.com/pavimento-flexible/)
+- [Pavimento Rigido](https://maipu.sondajespt.com/pavimento-rigido/)
+- [Permeabilidad In Situ](https://maipu.sondajespt.com/permeabilidad-in-situ/)
+- [Pilotes](https://maipu.sondajespt.com/pilotes/)
+- [Refraccion Sismica](https://maipu.sondajespt.com/refraccion-sismica/)
+- [Resistividad](https://maipu.sondajespt.com/resistividad/)
+- [Sismica](https://maipu.sondajespt.com/sismica/)
+- [Sondajes Spt](https://maipu.sondajespt.com/sondajes-spt/)
+- [Taludes](https://maipu.sondajespt.com/taludes/)
+- [Triaxial](https://maipu.sondajespt.com/triaxial/)
+- [Tuneles Suelo Blando](https://maipu.sondajespt.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://maipu.sondajespt.com/vibrocompactacion/)
+- [Zapatas](https://maipu.sondajespt.com/zapatas/)
+
+## Contact
+- Website: https://maipu.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Maipú, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
